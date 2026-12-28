@@ -2,6 +2,10 @@
 
 # Intune Detection Scripts
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 PowerShell detection scripts for Microsoft Intune Win32 apps. Each script checks whether a specific application is present and returns the exit codes Intune expects:
 
 - `0`: detected / installed
